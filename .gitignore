@@ -1,0 +1,13 @@
+/build/
+/out/
+.vs/
+*.exe
+*.pdb
+*.obj
+*.csv
+
+*.lib
+*.res
+*.sqlite*
+
+SHA256SUMS.txt
