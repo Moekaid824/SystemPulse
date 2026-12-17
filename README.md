@@ -4,14 +4,15 @@ A Windows desktop monitor for investigating slowdowns. If a browser starts laggi
 
 Built with C++17, Win32, GDI, Windows performance counters and SQLite. No account, network service or administrator access is required.
 
+## Desktop preview
+
+![SystemPulse running on Windows with a CPU chart and sortable processes](docs/overview.webp)
+
+The Overview shows CPU, memory, GPU, disk and network readings alongside a searchable process list. Hover over the chart to inspect a sample. Open History to review up to seven days of saved readings.
+
 ## Run on Windows 10 or 11, x64
 
-Extract the ZIP and choose one option.
-
-- Open **SystemPulse.exe** to run directly.
-- Open **SystemPulse-Setup.exe** and choose **Yes** to install for your account and add a Start menu shortcut. Close an existing instance before updating. Choose **No** and confirm to remove the installed app and shortcut while retaining your settings and history.
-
-Both options store preferences and readings in the same per-user directory. The release binaries are unsigned. If your device blocks them, use the source build below. The repository excludes binaries. Download a release or build from source.
+The [v1.0.0 release](https://github.com/Moekaid824/SystemPulse/releases/tag/v1.0.0) provides source code. Follow the [build instructions](#build-and-verify) below. After compiling, open `build/Release/SystemPulse.exe` directly or use `build/Release/SystemPulse-Setup.exe` for a Start menu shortcut. Both use the same local settings. Unsigned builds may be restricted by Windows application security policies.
 
 ## Using the monitor
 
